@@ -1,0 +1,97 @@
+/* Main Container */
+.guides-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+  }
+  
+  /* Page Title */
+  .title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 34px;
+    font-weight: 700;
+    color: #1f2937;
+  }
+  
+  /* Guide Card */
+  .guide-card {
+    background: #f9f9f9;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 40px;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+  }
+  
+  .guide-card h2 {
+    font-size: 24px;
+    margin-bottom: 16px;
+    color: #111827;
+  }
+  
+  /* Thumbnail Wrapper */
+  .thumbnail-wrapper {
+    position: relative;
+    text-align: center;
+    margin: 20px 0;
+    cursor: pointer;
+  }
+  
+  /* Video Thumbnail Image */
+  .video-thumbnail {
+    width: 100%;
+    max-width: 720px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  
+  .video-thumbnail:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Play Icon Image Overlay */
+  .play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 80px;
+    height: 80px;
+    transform: translate(-50%, -50%);
+    opacity: 0.85;
+    transition: opacity 0.3s ease;
+  }
+  
+  .thumbnail-wrapper:hover .play-icon {
+    opacity: 1;
+  }
+  
+  /* Guide Info Text */
+  .info {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    margin-top: 16px;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .title {
+      font-size: 26px;
+    }
+  
+    .guide-card h2 {
+      font-size: 20px;
+    }
+  
+    .video-thumbnail {
+      max-width: 100%;
+    }
+  
+    .play-icon {
+      width: 60px;
+      height: 60px;
+    }
+  }
+  

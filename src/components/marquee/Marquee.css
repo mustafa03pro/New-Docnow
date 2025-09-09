@@ -1,0 +1,27 @@
+.marq {
+    width: 100%;
+    background: #f8f8f8;
+    padding: 10px 0;
+    overflow: hidden;
+    position: relative;
+    bottom: 100px;
+}
+
+.ayan {
+    display: flex;
+    align-items: center;
+}
+
+.logo-wrapper {
+    display: inline-block;
+    margin-right: 100px; /* Adds spacing between images */
+}
+
+.logo-wrapper img {
+    height: 100px;
+    width: auto;
+    
+}
+img{
+    mix-blend-mode: darken;
+}

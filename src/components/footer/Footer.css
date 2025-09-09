@@ -1,0 +1,51 @@
+.footer{
+    display: flex;
+    
+}
+.logo{
+    height: 300px;
+    width: 300px;
+    box-sizing: border-box;
+}
+.team{
+    height: 300px;
+    width:500px;
+    background-color: black;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+.head{
+    padding-top: 40px;
+    padding-bottom: 50px;
+    text-decoration: underline;
+    /* box-sizing: border-box; */
+}
+.names{
+    padding-bottom: 50px;
+}
+.roll{
+    height: 300px;
+    width:500px;
+    background-color: black;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+.r{
+    padding-bottom: 50px;
+    /* box-sizing: border-box;   */
+}
+.nawab{
+    justify-content: center;
+    padding-top: 70px ;
+    padding-right: 20px;
+    background-color: black;
+}
+.ns{
+    mix-blend-mode:lighten;
+}
